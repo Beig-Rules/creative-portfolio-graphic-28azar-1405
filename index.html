@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نرگس محمدی | طراح گرافیک</title>
+  <meta name="description" content="پورتفولیو طراح گرافیک فارسی. هویت بصری، پوستر و طراحی چاپ.">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#F8F8F6;--surface:#FFF;--text:#111;--muted:#5C5C5C;--border:#E5E5E3;--accent:#111}
+    [data-theme="dark"]{--bg:#0D0D0D;--surface:#161616;--text:#F5F5F3;--muted:#A0A0A0;--border:#2A2A2A;--accent:#FFF}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'Vazirmatn',sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+    .container{max-width:1000px;margin:0 auto;padding:0 24px}
+    header{border-bottom:1px solid var(--border);padding:16px 0;position:sticky;top:0;background:var(--bg);z-index:10}
+    nav{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:700}
+    .theme-toggle{background:none;border:1px solid var(--border);padding:8px 16px;border-radius:6px;cursor:pointer;color:var(--text);font-family:inherit}
+    .hero{padding:120px 0;text-align:center}.hero h1{font-size:clamp(2.5rem,6vw,4rem);margin-bottom:12px}
+    .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:16px 32px;text-decoration:none;border-radius:6px;font-weight:500}
+    section{padding:80px 0;border-top:1px solid var(--border)}h2{text-align:center;margin-bottom:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}.card{background:var(--surface);border:1px solid var(--border);height:180px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:500}
+    footer{border-top:1px solid var(--border);padding:40px 0;text-align:center;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header><div class="container"><nav><div class="logo">نرگس محمدی</div><button class="theme-toggle" onclick="toggleTheme()">تیره / روشن</button></nav></div></header>
+  <section class="hero"><div class="container"><h1>طراحی گرافیک<br>با روح ایرانی</h1><p>هویت بصری، پوستر، بسته‌بندی و طراحی چاپ برای برندهای فارسی.</p><a href="#contact" class="btn">همکاری</a></div></section>
+  <section><div class="container"><h2>کارهای منتخب</h2><div class="grid"><div class="card">هویت برند قهوه</div><div class="card">پوستر فستیوال</div><div class="card">بسته‌بندی محصول</div><div class="card">لوگو استارتاپ</div></div></div></section>
+  <section id="contact" style="text-align:center"><div class="container"><h2>بیایید کار کنیم</h2><a href="mailto:narges@example.com" class="btn">ایمیل</a></div></section>
+  <footer><div class="container">نرگس محمدی © 1405</div></footer>
+  <script>function toggleTheme(){const h=document.documentElement;const c=h.getAttribute('data-theme')||'light';const n=c==='light'?'dark':'light';h.setAttribute('data-theme',n);localStorage.setItem('theme',n)}const s=localStorage.getItem('theme');if(s)document.documentElement.setAttribute('data-theme',s);</script>
+</body>
+</html>
